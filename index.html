@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | B.Tech CSE Student</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Hi, I'm <span class="gradient-text">Bivek Mahato</span></h1>
+                <h2 class="hero-subtitle">B.Tech CSE Student | Aspiring Software Developer</h2>
+                <p class="hero-description">Passionate about technology, AI, and building innovative software solutions that make a difference.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-container">
+                    <img src="profile.jpg" alt="Profile" class="profile-img">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a B.Tech CSE student passionate about coding and technology.</p>
+                    <p>I enjoy exploring fields like AI, Web Development, Cloud Computing, and Data Analytics. I love learning new things, building projects, and constantly improving my skills to grow as a developer.</p>
+                    
+                    <div class="interests">
+                        <h3>Areas of Interest</h3>
+                        <div class="interest-tags">
+                            <span class="tag">Artificial Intelligence</span>
+                            <span class="tag">Web Development</span>
+                            <span class="tag">Data Analytics</span>
+                            <span class="tag">Software Engineering</span>
+                            <span class="tag">Cloud Computing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>C</span>
+                            <span class="skill-percentage" data-target="50">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="50"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>C++</span>
+                            <span class="skill-percentage" data-target="50">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="50"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Java</span>
+                            <span class="skill-percentage" data-target="75">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Python</span>
+                            <span class="skill-percentage" data-target="90">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <span class="skill-percentage" data-target="60">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="60"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Web Development</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>HTML</span>
+                            <span class="skill-percentage" data-target="95">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>CSS</span>
+                            <span class="skill-percentage" data-target="90">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <span class="skill-percentage" data-target="60">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="60"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>React</span>
+                            <span class="skill-percentage" data-target="30">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="30"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools & Technologies</h3>
+                    <div class="tech-icons">
+                        <div class="tech-icon">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="tech-icon">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="tech-icon">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Tableau</span>
+                        </div>
+                        <div class="tech-icon">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Power BI</span>
+                        </div>
+                        <div class="tech-icon">
+                            <i class="fab fa-google"></i>
+                            <span>Google Cloud</span>
+                        </div>
+                        <div class="tech-icon">
+                            <i class="fas fa-brain"></i>
+                            <span>AI Tools</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="1.png" alt="College Clubs Central">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://bivekm01.github.io/UCE-manager/" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="https://github.com/bivekm01/UCE-manager" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>UCE-manager</h3>
+                        <p>A comprehensive platform for managing college clubs, events, and student engagement with real-time updates and interactive features.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="2.png" alt="Fireworks Animation">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://bivekm01.github.io/canteen-project-/" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="https://github.com/bivekm01/canteen-project-" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>canteen-project</h3>
+                        <p>A web-based canteen platform that allows students to explore food categories, view menus from different shops, and place orders easily. Designed to simplify campus food ordering with an organized interface and smooth navigation</p>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">html</span>
+                            <span class="tag">css</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="education-details">
+                        <h3>B.Tech in Computer Science Engineering</h3>
+                        <p class="institution">Parul University, Gujarat</p>
+                        <p class="education-description">Pursuing comprehensive education in computer science fundamentals, algorithms, data structures, and software development with focus on modern technologies.</p>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-details">
+                        <h3>12th Grade (Higher Secondary)</h3>
+                        <p class="institution">V.S. Niketan Secondary School, Kathmandu, Nepal</p>
+                        <p class="education-description">Completed higher secondary education with focus on science and mathematics, building strong analytical and problem-solving skills.</p>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-details">
+                        <h3>10th Grade (Secondary)</h3>
+                        <p class="institution">Shree Janata Secondary School, Siraha, Nepal</p>
+                        <p class="education-description">Completed secondary education with strong foundation in core subjects and developed passion for technology and innovation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates-preview">
+        <div class="container">
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <div class="certificates-intro">
+                <p>I've completed various professional certifications and training programs to enhance my skills in cloud computing, AI, data analytics, and software development.</p>
+                <button class="btn btn-primary view-certificates-btn" id="viewCertificatesBtn">
+                    <i class="fas fa-certificate"></i> View All Certificates
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Modal/Gallery -->
+    <div class="certificates-modal" id="certificatesModal">
+        <div class="modal-header">
+            <h2>My Certifications</h2>
+            <button class="close-modal" id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="modal-content">
+            <div class="certificates-grid">
+                <!-- Certificate 1 -->
+                <div class="certificate-card" data-certificate="1">
+                    <div class="certificate-image">
+                        <img src="genai.png" alt="Google Cloud Certificate">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Gen AI Academy </h3>
+                        <p class="issuer"><i class="fas fa-building"></i> Gen AI Academy</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> 2025</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="certificate-card" data-certificate="2">
+                    <div class="certificate-image">
+                        <img src="hac.png" alt="Hackathons certificate">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Certificate of Participation in Hack Node India</h3>
+                        <p class="issuer"><i class="fas fa-building"></i> Hackathon participation</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> 2025</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 3 -->
+                <div class="certificate-card" data-certificate="3">
+                    <div class="certificate-image">
+                        <img src="ux.jpg" alt="UX Certificate">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Design Smarter: A UX Masterclass with Figma</h3>
+                        <p class="issuer"><i class="fas fa-building"></i> Design Smarter: A UX Masterclass with Figma</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> 2025</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 4 -->
+                <div class="certificate-card" data-certificate="4">
+                    <div class="certificate-image">
+                        <img src="aws.png" alt="AWS Academy Certificate">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>AWS Academy Graduate – AWS Academy Cloud Foundations</h3>
+                        <p class="issuer"><i class="fas fa-building"></i> AWS Academy</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> 2025</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 5 -->
+                <div class="certificate-card" data-certificate="5">
+                    <div class="certificate-image">
+                        <img src="link.png" alt="Linkdin & Microsoft Certificate">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Career Essentials in Generative AI by Microsoft and LinkedIn</h3>
+                        <p class="issuer"><i class="fas fa-building"></i> Linkdin</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> 2025</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 6 -->
+                <div class="certificate-card" data-certificate="6">
+                    <div class="certificate-image">
+                        <img src="hack2.png" alt="Gen AI Academy 2.0 – Completion Certificate">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Gen AI Academy 2.0 – Completion Certificate</h3>
+                        <p class="issuer"><i class="fas fa-building"></i> Gen AI Academy 2.0</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> 2025</p>
+                    </div>
+                </div>
+
+                <!-- Add more certificates as needed -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox for Certificate Viewing -->
+    <div class="certificate-lightbox" id="certificateLightbox">
+        <button class="lightbox-close" id="closeLightbox">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-prev" id="prevCertificate">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-next" id="nextCertificate">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="Certificate" id="lightboxImage">
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:your.email@example.com">your.email@example.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Portfolio. Built with passion and code.</p>
+                <div class="social-links">
+                    <a href="https://github.com/yourusername" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:your.email@example.com"><i class="fas fa-envelope"></i></a>
+                    <a href="https://twitter.com/yourhandle" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Social Icons -->
+    <div class="floating-social">
+        <a href="https://github.com/bivekm01" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/bivek-mahato-963b5938b/" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+        <a href="bivekmahato31@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
